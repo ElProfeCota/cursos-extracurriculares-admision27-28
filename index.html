@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursos extracurriculares válidos para Admisión</title>
+<meta name="claude:search" content="Buscador del catálogo de cursos extracurriculares válidos para el proceso de admisión en educación básica. Se elige un estado, luego la institución, y se ven sus cursos con las horas de cada uno; también hay un buscador por nombre de curso y una suma de horas. Página de consulta en color vino con listas filtrables.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F4F5,#141012);--surf:light-dark(#FFFFFF,#1E181B);--ink:light-dark(#141012,#F2ECEE);--mut:light-dark(#655A5E,#A99CA1);--teal:light-dark(#7B072A,#D9617F);--band:#7B072A;--rule:light-dark(#E4DADD,#352B2F);--soft:light-dark(#F5E6EB,#3A1A24);--acc:light-dark(#2D5878,#86B6D8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Roboto Slab",Rockwell,Georgia,serif;font-weight:700;line-height:1.1;margin:0}
+a{color:var(--teal)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+button,input,select{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.brandbar{background:var(--surf);border-bottom:3px solid var(--teal)}
+.brandbar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding-block:12px}
+.wordmark{margin:0;font-family:"Roboto Slab",Rockwell,Georgia,serif;font-weight:800;font-size:clamp(17px,2.6vw,24px);line-height:1.3}
+.wordmark sup{font-size:.5em;font-weight:700}
+.wordmark .amp,.wordmark .tag,.brands .amp{color:var(--teal)}
+.wordmark .tag{font-weight:600;white-space:nowrap}
+.logo{display:flex;align-items:flex-start;gap:2px;background:#fff;border-radius:8px;padding:6px 8px}
+.logo img{display:block;width:150px;height:auto}
+.logo span{font-weight:700;font-size:10px;color:#000;line-height:1}
+@media(max-width:520px){.logo img{width:110px}}
+</style>
+<div class="brandbar"><div class="wrap">
+  <p class="wordmark">El Profe Cota<sup>®</sup> <span class="amp">&amp;</span> Maestros Sinaloa<sup>®</sup> <span class="tag">#SoyPRONI</span></p>
+  <div class="logo"><img src="logo.png" alt="Maestros Sinaloa" width="900" height="210"><span>®</span></div>
+</div></div>
+
+<style>
+header{background:var(--band);color:#fff;padding:28px 0 22px}
+header h1{font-size:clamp(28px,4.6vw,44px);font-weight:800}
+header p{margin:10px 0 0;max-width:62ch;color:#F5E6EB}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.links a{color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);padding:9px 14px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover{background:rgba(255,255,255,.22)}
+</style>
+<header>
+  <div class="wrap">
+    <h1>Cursos extracurriculares válidos para Admisión</h1>
+    <p>Educación básica, ciclo escolar 2027-2028. Elige tu estado, luego la institución, y verás sus cursos con las horas de cada uno.</p>
+    <div class="links">
+      <a href="https://usicamm.sep.gob.mx/usicamm_dsk08/2027-2028/catalogos/admision/cat_cursos_extracurriculares_admision_basica_2026_2027.pdf" target="_blank" rel="noopener">Catálogo oficial en PDF</a>
+      <a href="https://usicamm.sep.gob.mx/convocatorias" target="_blank" rel="noopener">Convocatorias USICAMM</a>
+      <a href="https://cursos-extracurriculares.web.app/" target="_blank" rel="noopener">Consulta oficial de USICAMM</a>
+    </div>
+  </div>
+</header>
+
+<style>
+.tool{padding:22px 0 120px}
+.search{display:flex;gap:10px;align-items:center;margin-bottom:18px}
+.search input{flex:1;height:52px;border:2px solid var(--rule);border-radius:12px;padding:0 16px;background:var(--surf)}
+.search input:focus{border-color:var(--teal);outline:none}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 14px;font-size:15px;color:var(--mut)}
+.crumbs button{background:none;border:0;color:var(--teal);cursor:pointer;padding:8px 4px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.step{font-size:13px;font-weight:600;color:var(--mut);margin:0 0 8px}
+h2{font-size:clamp(24px,3.2vw,32px);margin:0 0 14px}
+.states{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
+.states button{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:2px;text-align:left;min-height:52px;padding:10px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--surf);cursor:pointer;font-weight:700}
+.states button:hover{border-color:var(--teal);background:var(--soft)}
+.states button small,.ilist small{color:var(--mut);font-weight:400;font-size:13px;white-space:nowrap}
+.states button.na{border-style:dashed}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+@media(min-width:900px){.cols{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.cols.one{grid-template-columns:minmax(0,1fr)}}
+.ilist{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.ilist button{width:100%;display:flex;justify-content:space-between;gap:12px;align-items:center;text-align:left;padding:13px 10px;min-height:52px;border:0;border-bottom:1px solid var(--rule);background:none;cursor:pointer;font-size:15px;line-height:1.35}
+.ilist button:hover{background:var(--soft)}
+.ilist button[aria-current=true]{background:var(--soft);box-shadow:inset 4px 0 0 var(--teal);font-weight:600}
+.panel{position:relative}
+@media(min-width:900px){.panel{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}}
+.ctools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.ctools input{flex:1 1 200px;height:44px;border:1px solid var(--rule);border-radius:10px;padding:0 12px;background:var(--bg)}
+.ctools select{height:44px;border:1px solid var(--rule);border-radius:10px;padding:0 10px;background:var(--bg)}
+.clist{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.clist li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 6px;border-bottom:1px solid var(--rule)}
+.clist label{display:contents;cursor:pointer}
+.clist input{width:22px;height:22px;accent-color:var(--teal)}
+.clist .nm{font-size:15px;line-height:1.35}
+.clist .meta{display:block;font-size:13px;color:var(--mut);margin-top:2px}
+.hrs{font-weight:700;font-variant-numeric:tabular-nums;color:var(--teal);white-space:nowrap;text-align:right}
+.hrs span{font-weight:400;color:var(--mut);font-size:13px}
+.note{font-size:14px;color:var(--mut);margin:10px 0 0}
+.flag{display:inline-block;font-size:12px;font-weight:600;color:var(--acc);border:1px solid currentColor;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:1px}
+.empty{padding:24px 4px;color:var(--mut)}
+.more{margin-top:12px;min-height:44px;padding:0 16px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);cursor:pointer}
+</style>
+<main class="tool wrap">
+  <div class="search">
+    <input id="q" type="search" placeholder="Buscar un curso o institución en todo el país…" autocomplete="off" aria-label="Buscar curso o institución">
+  </div>
+  <nav class="crumbs" id="crumbs" aria-label="Ruta"></nav>
+  <section id="view"><p class="empty" id="loading">Cargando catálogo…</p></section>
+</main>
+
+<style>
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--bg);padding:10px 0;z-index:5;transform:translateY(110%);transition:transform .2s}
+.bar.on{transform:none}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.bar b{font-size:20px;font-variant-numeric:tabular-nums}
+.bar .pts{font-size:14px;opacity:.85}
+.bar button{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid currentColor;background:none;color:inherit;cursor:pointer}
+.bar .btns{display:flex;gap:8px}
+</style>
+<div class="bar" id="bar" role="status">
+  <div class="wrap">
+    <div><b id="sumH">0 h</b> <span id="sumN"></span><div class="pts" id="sumP"></div></div>
+    <div class="btns"><button id="showSel" type="button">Ver mi selección</button><button id="clr" type="button">Vaciar</button></div>
+  </div>
+</div>
+
+<style>
+.info{background:var(--soft);padding:44px 0 56px;border-top:1px solid var(--rule)}
+.info .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+@media(min-width:900px){.info .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.info h2{font-size:28px}
+.info ul{padding-left:20px;margin:0}.info li{margin-bottom:8px}
+.scale{display:grid;gap:8px;margin-top:4px}
+.scale div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
+.scale i{display:block;height:30px;background:var(--teal);border-radius:4px;color:#fff;font-style:normal;font-size:13px;font-weight:600;padding:5px 8px;white-space:nowrap}
+.src{font-size:13px;color:var(--mut);margin-top:10px}
+footer{padding:22px 0;font-size:13px;color:var(--mut)}
+.brands{font-family:"Roboto Slab",Rockwell,Georgia,serif;font-weight:600;font-size:15px;color:var(--ink);margin:8px 0 0}
+</style>
+<section class="info">
+  <div class="wrap grid">
+    <div>
+      <h2>Cómo cuentan las horas</h2>
+      <p>Se suman las horas de todas tus constancias. Cuentan desde 20 horas como mínimo y hasta 200 como máximo, y se convierten en puntaje así:</p>
+      <div class="scale">
+        <div><span>20 a 50 h</span><i style="width:37.5%">2.50 a 3.75</i></div>
+        <div><span>51 a 100 h</span><i style="width:58.3%">3.79 a 5.83</i></div>
+        <div><span>101 a 150 h</span><i style="width:79.1%">5.87 a 7.91</i></div>
+        <div><span>151 a 200 h</span><i style="width:100%">7.95 a 10</i></div>
+      </div>
+      <p class="src">Fuente: aviso del sitio oficial de consulta de USICAMM. La vigencia de cada constancia es de tres años, contados desde su fecha de expedición hasta tu fecha de registro. Un mismo curso tomado varias veces cuenta una sola vez.</p>
+    </div>
+    <div>
+      <h2>Antes de usar esta página</h2>
+      <ul>
+        <li>Es una herramienta de consulta <strong>no oficial</strong>. La lista de cursos y horas es la del catálogo publicado por USICAMM (10,726 registros); ante cualquier duda, manda el documento oficial.</li>
+        <li>El catálogo oficial <strong>no incluye el estado</strong> de cada institución. El estado lo agregamos a partir del nombre de la institución y de fuentes públicas.</li>
+        <li>Algunas instituciones aparecen en el catálogo con un nombre genérico (por ejemplo, “Centro Regional de Educación Normal”) que corresponde a escuelas de distintos estados. Esas están en <em>Sin estado en el catálogo</em>; también las encuentras con el buscador.</li>
+        <li>Tu selección y la suma de horas se guardan solo en este navegador.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">Datos: Catálogo nacional de cursos extracurriculares para el proceso de admisión en educación básica, ciclo escolar 2027-2028, Unidad del Sistema para la Carrera de las Maestras y los Maestros.<p class="brands">© 2026 El Profe Cota® <span class="amp">&amp;</span> Maestros Sinaloa® · #SoyPRONI</p></div></footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const slug = s => norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const NE = 'Sin estado en el catálogo';
+const fmt = n => n.toLocaleString('es-MX');
+let D, byState = new Map(), byInst = [], sel = new Set(), st = {estado:null, inst:null, f:'', sort:'az'}, onlySel = false;
+
+const store = {
+  get(){ try { return JSON.parse(localStorage.getItem('cursosSel') || '[]'); } catch(e){ return []; } },
+  set(){ try { localStorage.setItem('cursosSel', JSON.stringify([...sel])); } catch(e){} }
+};
+// clave estable de un curso: institución|curso|horas
+const key = c => D.i[c[0]].n + '|' + c[1] + '|' + c[2];
+
+function points(h){
+  if (h < 20) return 'Menos de 20 h: aún no suma puntaje';
+  const t = Math.min(h, 200);
+  const r = t<=50?'2.50 a 3.75':t<=100?'3.79 a 5.83':t<=150?'5.87 a 7.91':'7.95 a 10';
+  return (h>200?'Cuentan 200 h como máximo · ':'') + 'Rango de puntaje: ' + r;
+}
+function updBar(){
+  const cs = D.c.filter(c => sel.has(key(c)));
+  const h = cs.reduce((a,c)=>a+c[2],0);
+  $('sumH').textContent = fmt(h) + ' h';
+  $('sumN').textContent = cs.length + (cs.length===1?' curso seleccionado':' cursos seleccionados');
+  $('sumP').textContent = points(h);
+  $('bar').classList.toggle('on', cs.length>0);
+}
+function courseRow(c, withInst){
+  const k = key(c), inst = D.i[c[0]];
+  return `<li><label><input type="checkbox" data-k="${esc(k)}" ${sel.has(k)?'checked':''} aria-label="Sumar ${esc(c[1])}"><span class="nm">${esc(c[1])}${withInst?`<span class="meta">${esc(inst.n)} · ${esc(inst.e)}</span>`:''}</span></label><span class="hrs">${c[2]} <span>h</span></span></li>`;
+}
+function crumbs(){
+  const p = [`<button type="button" data-go="">Estados</button>`];
+  if (st.estado) p.push('›', `<button type="button" data-go="${esc(st.estado)}">${esc(st.estado)}</button>`);
+  $('crumbs').innerHTML = (st.estado||onlySel) ? p.join(' ') : '';
+}
+function sorted(list){
+  const l = [...list];
+  if (st.sort==='mas') l.sort((a,b)=>b[2]-a[2]||a[1].localeCompare(b[1],'es'));
+  else if (st.sort==='menos') l.sort((a,b)=>a[2]-b[2]||a[1].localeCompare(b[1],'es'));
+  else l.sort((a,b)=>a[1].localeCompare(b[1],'es')||a[2]-b[2]);
+  return l;
+}
+function viewStates(){
+  const names = [...byState.keys()].filter(e=>e!==NE).sort((a,b)=>a.localeCompare(b,'es'));
+  if (byState.has(NE)) names.push(NE);
+  $('view').innerHTML = `<p class="step">Paso 1 de 3</p><h2>¿En qué estado está la institución?</h2>
+  <div class="states">${names.map(e=>{const v=byState.get(e);return `<button type="button" data-go="${esc(e)}" class="${e===NE?'na':''}"><span>${esc(e)}</span><small>${v.insts.length} inst. · ${fmt(v.n)} cursos</small></button>`}).join('')}</div>
+  <p class="note">${fmt(D.total)} cursos de ${D.i.length} instituciones.</p>`;
+}
+function viewState(){
+  const v = byState.get(st.estado);
+  if (!v){ st.estado=null; return render(); }
+  const insts = [...v.insts].sort((a,b)=>D.i[a].n.localeCompare(D.i[b].n,'es'));
+  if (st.inst==null || !insts.includes(st.inst)) st.inst = null;
+  const wide = matchMedia('(min-width:900px)').matches;
+  if (st.inst==null && wide) st.inst = insts[0];
+  const list = insts.map(i=>`<li><button type="button" data-inst="${i}" aria-current="${i===st.inst}">${esc(D.i[i].n)}${D.i[i].x==='por_confirmar'?'<span class="flag">estado por confirmar</span>':''} <small>${byInst[i].length} cursos</small></button></li>`).join('');
+  const neNote = st.estado===NE ? '<p class="note">Estas instituciones aparecen en el catálogo con un nombre que no indica el estado, o que comparten varias escuelas de distintos estados.</p>' : '';
+  $('view').innerHTML = `<p class="step">Paso 2 de 3</p><h2>${esc(st.estado)}</h2>${neNote}
+  <div class="cols"><div><ul class="ilist" id="ilist">${list}</ul></div><div class="panel" id="panel"></div></div>`;
+  panel();
+}
+function panel(){
+  const p = $('panel'); if (!p) return;
+  if (st.inst==null){ p.innerHTML=''; return; }
+  const inst = D.i[st.inst], f = norm(st.f);
+  const cs = sorted(byInst[st.inst].filter(c=>!f||norm(c[1]).includes(f)));
+  p.innerHTML = `<p class="step">Paso 3 de 3</p><h3 style="font-size:22px;margin:0 0 12px">${esc(inst.n)}</h3>
+  <div class="ctools"><input id="cf" type="search" placeholder="Filtrar cursos de esta institución" value="${esc(st.f)}" aria-label="Filtrar cursos"><select id="so" aria-label="Ordenar"><option value="az">Nombre A–Z</option><option value="mas">Más horas</option><option value="menos">Menos horas</option></select></div>
+  <ul class="clist">${cs.map(c=>courseRow(c,false)).join('') || '<li class="empty">Ningún curso coincide.</li>'}</ul>
+  <p class="note">${byInst[st.inst].length} cursos. Marca la casilla para sumar sus horas.</p>`;
+  $('so').value = st.sort;
+}
+function viewSearch(q){
+  const n = norm(q).trim(), words = n.split(/\s+/);
+  const hits = D.c.filter(c=>{const t=norm(c[1]+' '+D.i[c[0]].n+' '+D.i[c[0]].e);return words.every(w=>t.includes(w));});
+  const shown = sorted(hits).slice(0, 300);
+  $('view').innerHTML = `<h2>${fmt(hits.length)} resultado${hits.length===1?'':'s'} para “${esc(q)}”</h2>
+  <ul class="clist">${shown.map(c=>courseRow(c,true)).join('') || '<li class="empty">Sin resultados. Prueba con menos palabras.</li>'}</ul>
+  ${hits.length>300?`<p class="note">Se muestran los primeros 300. Escribe más palabras para acotar.</p>`:''}`;
+}
+function viewSel(){
+  const cs = sorted(D.c.filter(c=>sel.has(key(c))));
+  $('view').innerHTML = `<h2>Mi selección</h2><ul class="clist">${cs.map(c=>courseRow(c,true)).join('') || '<li class="empty">Aún no has marcado cursos.</li>'}</ul>`;
+}
+function render(){
+  const q = $('q').value.trim();
+  crumbs();
+  if (q.length >= 3) return viewSearch(q);
+  if (onlySel) return viewSel();
+  st.estado ? viewState() : viewStates();
+}
+function go(estado){
+  onlySel = false; $('q').value = '';
+  st.estado = estado || null; st.inst = null; st.f = '';
+  const h = estado ? '#' + slug(estado) : '';
+  if (location.hash !== h) history.replaceState(null, '', h || location.pathname + location.search);
+  render(); window.scrollTo({top: document.querySelector('.tool').offsetTop - 8});
+}
+function fromHash(){
+  const h = location.hash.slice(1);
+  const e = [...byState.keys()].find(x=>slug(x)===h);
+  st.estado = e || null; st.inst = null; render();
+}
+
+document.addEventListener('click', e=>{
+  const g = e.target.closest('[data-go]'); if (g) return go(g.dataset.go);
+  const b = e.target.closest('[data-inst]');
+  if (b){ st.inst = +b.dataset.inst; st.f=''; document.querySelectorAll('#ilist [aria-current]').forEach(x=>x.setAttribute('aria-current', x===b)); panel();
+    if (!matchMedia('(min-width:900px)').matches) $('panel').scrollIntoView({block:'start'}); }
+});
+document.addEventListener('change', e=>{
+  if (e.target.matches('input[data-k]')){ const k=e.target.dataset.k; e.target.checked?sel.add(k):sel.delete(k); store.set(); updBar(); if(onlySel) viewSel(); }
+  if (e.target.id==='so'){ st.sort=e.target.value; panel(); }
+});
+document.addEventListener('input', e=>{
+  if (e.target.id==='cf'){ st.f=e.target.value; const pos=e.target.selectionStart; panel(); const n=$('cf'); n.focus(); n.setSelectionRange(pos,pos); }
+});
+let qt; $('q').addEventListener('input', ()=>{ clearTimeout(qt); qt=setTimeout(render,180); });
+$('clr').addEventListener('click', ()=>{ sel.clear(); store.set(); updBar(); render(); });
+$('showSel').addEventListener('click', ()=>{ onlySel=true; $('q').value=''; render(); window.scrollTo({top:document.querySelector('.tool').offsetTop-8}); });
+addEventListener('hashchange', fromHash);
+addEventListener('claude:export', e=>{ if(D) e.detail.setRows('#view', D.c.map(c=>({Estado:D.i[c[0]].e, 'Institución':D.i[c[0]].n, Curso:c[1], Horas:c[2]}))); });
+
+fetch('cursos.json').then(r=>r.json()).then(d=>{
+  D = d;
+  byInst = D.i.map(()=>[]);
+  for (const c of D.c) byInst[c[0]].push(c);
+  D.i.forEach((x,i)=>{ const s = byState.get(x.e) || {insts:[], n:0}; s.insts.push(i); s.n += byInst[i].length; byState.set(x.e, s); });
+  const valid = new Set(D.c.map(key));
+  store.get().forEach(k=>valid.has(k)&&sel.add(k));
+  updBar(); fromHash();
+}).catch(()=>{ $('view').innerHTML = '<p class="empty">No se pudo cargar el catálogo. Recarga la página.</p>'; });
+}
+</script>
+</body>
+</html>
